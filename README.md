@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/8c206275-d89b-4647-acda-2015ecbf6951
 Original implementation link (Instagram → @pycode.hubb): https://www.instagram.com/p/DgP9UxzjQc8/?hvrq=Y3B4ejQ5ZmticXlp
 <br>
 
-I saw on Instagram, a Python script that would delete some of the user's files if they said no. It looked something like this (I switched up some prompts) : 
+I saw on Instagram, a Python script that would delete some of the user's files if they said no. I thought it was funny & at that time, I wondered whether that script actually worked (I couldn't find out though..). It looked something like this (I switched up some prompts) : 
 <br>
 
 <img width="709" height="353" alt="image" src="https://github.com/user-attachments/assets/7765a5bf-acf3-41c6-813d-f8573c4d74af" />
