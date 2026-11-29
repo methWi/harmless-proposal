@@ -20,4 +20,4 @@ if stl.button("Submit"):
             stl.error("Alert: All your important files were deleted. MWUAHAHA 😈")
 
         except FileNotFoundError:
-            stl.error(f"{file_path} not found!")
+            stl.error(f"{file_path} not found! (jk, everything was deleted).")

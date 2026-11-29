@@ -1,5 +1,5 @@
 # Harmless Proposal ✨
-*README updated on: 28/11/2026.*
+*README last updated on: 29/11/2026.*
 
 ## Preview
 <br>
@@ -44,7 +44,7 @@ In essence, this was a fun little coding project to build, that doesn't do much 
 ## What I used to build this and any future implementations.
 **Tech stack:** Python, Streamlit
 <br>
-**Other tools I used:** Git, GitHub
+**Other tools I used:** Git, GitHub, ChatGPT
 <br>
 **Future Implementations:**
 - Probably add a form to input time, location and some notes.
